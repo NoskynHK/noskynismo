@@ -1,5 +1,14 @@
 [
   {
+    "numero": "4",
+    "etichetta": "Edizione straordinaria",
+    "data": "2026-12-07",
+    "titolo": "La Voce di LeviNosk",
+    "riassunto": "LE PRIME NOTIZIE, SICUREZZA ESTIVA, CRESCITA STIPENDI E ALBERO SKIRT",
+    "copertina": "/assets/img/uploads/screenshot-2026-12-09-154313.png",
+    "pdf": "/assets/docs/giornale-2026-12-09.pdf"
+  },
+  {
     "numero": "3",
     "etichetta": "Edizione straordinaria",
     "data": "2026-11-23",
